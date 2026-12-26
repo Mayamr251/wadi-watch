@@ -1,0 +1,552 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="o5w4ARPF_Fi1YixnD7iM">
+    <mxGraphModel dx="2220" dy="813" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="B9raTFdH7CoYwtlerGp2-50" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-48">
+          <mxGeometry relative="1" x="0.0492" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="110" />
+              <mxPoint x="720" y="280" />
+              <mxPoint x="993" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-51" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-47">
+          <mxGeometry relative="1" x="-0.0014" as="geometry">
+            <Array as="points">
+              <mxPoint x="10" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-52" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-49">
+          <mxGeometry relative="1" x="-0.1135" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="242.5" />
+              <mxPoint x="550" y="242.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-46" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;SendTaskController&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ assignTaskToTeam(officer_ID, task_ID, team_ID) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ validateTeamAvailability(team_ID) : boolean&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="340" x="310" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-53" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-84" connectable="0" parent="B9raTFdH7CoYwtlerGp2-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.9089" as="geometry">
+            <mxPoint x="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-85" connectable="0" parent="B9raTFdH7CoYwtlerGp2-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.8128" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-86" connectable="0" parent="B9raTFdH7CoYwtlerGp2-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Authorize" vertex="1">
+          <mxGeometry relative="1" x="-0.0148" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-66" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-63">
+          <mxGeometry relative="1" x="0.0014" as="geometry">
+            <Array as="points">
+              <mxPoint x="110" y="955" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-87" connectable="0" parent="B9raTFdH7CoYwtlerGp2-66" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Inspects" vertex="1">
+          <mxGeometry relative="1" x="-0.0588" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-88" connectable="0" parent="B9raTFdH7CoYwtlerGp2-66" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.9693" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-89" connectable="0" parent="B9raTFdH7CoYwtlerGp2-66" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.912" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-47" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Officer&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- role : String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;(inherits Person attributes)&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+authorizeDispatch(aTask: RescueTask): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+authorizeStatusChange(aSensor: Sensor): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+checkPermission(officerID: string): string&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="145" width="360" x="-195" y="337.5" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-48" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Team&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- teamID : String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- workload : int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- status : String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- teamLocation : String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- teamName : String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-leaderPIN: string&lt;br&gt;-numAttempts: int = 0&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;+isAvailable(): boolean&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+incrementWorkload(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getAssignedTasks(): List&amp;lt;RescueTask&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+acceptTask(taskID: string): boolean&lt;br&gt;+verifyLeaderPIN(pin: string): boolean&lt;br&gt;+getNumAttempts(): int&lt;br&gt;+incrementAttemptsCounter(): void&lt;br&gt;-checkWorkload(): boolean&lt;br&gt;-verifyPIN(pin: string): boolean&lt;br&gt;-resetAttemptsCount(): void&lt;br&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="305" width="286" x="850" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-54" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=open;startFill=0;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-90" connectable="0" parent="B9raTFdH7CoYwtlerGp2-54" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Assigned" vertex="1">
+          <mxGeometry relative="1" x="0.0301" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-92" connectable="0" parent="B9raTFdH7CoYwtlerGp2-54" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.7676" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-93" connectable="0" parent="B9raTFdH7CoYwtlerGp2-54" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.8128" y="1" as="geometry">
+            <mxPoint x="8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-72" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-69">
+          <mxGeometry relative="1" x="0.3593" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="610" />
+              <mxPoint x="1470" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-94" connectable="0" parent="B9raTFdH7CoYwtlerGp2-72" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.9009" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-95" connectable="0" parent="B9raTFdH7CoYwtlerGp2-72" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Has" vertex="1">
+          <mxGeometry relative="1" x="0.0215" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-96" connectable="0" parent="B9raTFdH7CoYwtlerGp2-72" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.7625" y="1" as="geometry">
+            <mxPoint x="-202" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-49" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;RescueTask&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- taskID : String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- taskLocation : String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- taskStatus : String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- priority : String&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+updateStatus(new_Status: string): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+acceptTask(teamID: string): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getTaskDetails(): string&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getStatusUpdates(): List&amp;lt;TaskStatusUpdate&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+checkAssigned(): boolean&lt;/p&gt;" vertex="1">
+          <mxGeometry height="175" width="300" x="400" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-55" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-61">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1050" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-64" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-47">
+          <mxGeometry relative="1" x="0.0011" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-67" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-63">
+          <mxGeometry relative="1" x="-0.0019" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-58" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;SensorStatusController&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+markSensorBrokenOrStrange(officer_ID: string, sensor_ID: string, new_Status: SensorStatus):void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+flagSensorReadings(sensor_ID: string): void&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="590" x="390" y="679" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-59" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="B9raTFdH7CoYwtlerGp2-63">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="952.5" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-61" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;&lt;font face=&quot;Helvetica&quot;&gt;SensorReading&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;-readingID: string {key}&lt;br&gt;-value: float&lt;br&gt;-unit: string&lt;br&gt;-timeStamp: dateTime&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;+getReadingDetails(): string&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="145" width="260" x="920" y="882" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-62" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-97" connectable="0" parent="B9raTFdH7CoYwtlerGp2-62" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Records" vertex="1">
+          <mxGeometry relative="1" x="-0.1671" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-98" connectable="0" parent="B9raTFdH7CoYwtlerGp2-62" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.9117" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-99" connectable="0" parent="B9raTFdH7CoYwtlerGp2-62" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.6288" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-63" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontFamily=Helvetica;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;Sensor&lt;/font&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;-sensorID: string {key}&lt;br&gt;-sensorType: string&lt;br&gt;-sensorStatus: SensorStatus&lt;br&gt;-lastReadingTime: dateTime&lt;br&gt;-isFlagged: boolean = false&lt;br&gt;-installationDate: dateTime&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;+updateStatus(newStatus: SensorStatus): void&lt;br&gt;+flagSensor(): void&lt;br&gt;+getRecentReadings(): List&amp;lt;SensorReading&amp;gt;&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="420" x="310" y="859.5" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-68" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;b&gt;ViewTaskController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;+getAssignedTasks(teamID: string): List&amp;lt;RescueTask&amp;gt;&lt;br&gt;+getTaskDetails(taskID: string): RescueTask&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="120" width="360" x="1240" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-69" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontFamily=Helvetica;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;&lt;font&gt;TaskStatusUpdate&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;-updateID: string {key}&lt;br&gt;-status: string&lt;br&gt;-updateTime: dateTime&lt;br&gt;-description: string&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;&lt;div&gt;&lt;code&gt;&lt;span style=&quot;font-family: Helvetica;&quot;&gt;-sent: boolean = false&lt;/span&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font&gt;+getUpdateDetails(): string&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font&gt;+createUpdate(status: string, description: string, updateTime: dateTime): TaskStatusUpdate&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="145" width="500" x="1220" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-70" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-48">
+          <mxGeometry relative="1" x="0.0255" as="geometry">
+            <Array as="points">
+              <mxPoint x="1241" y="110" />
+              <mxPoint x="1241" y="108.9" />
+              <mxPoint x="1190" y="108.9" />
+              <mxPoint x="1190" y="280" />
+              <mxPoint x="1064.5" y="280" />
+            </Array>
+            <mxPoint x="1241" y="138.89" as="sourcePoint" />
+            <mxPoint x="1039.7600000000007" y="305.1149999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-71" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.648;entryY=0.015;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-49">
+          <mxGeometry relative="1" x="0.0008" as="geometry">
+            <Array as="points">
+              <mxPoint x="1420" y="220" />
+              <mxPoint x="594.4" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-80" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-76">
+          <mxGeometry relative="1" x="-0.0062" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-73" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;&lt;font face=&quot;Helvetica&quot;&gt;Person&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;-personID: string {key}&lt;br&gt;-name: string&lt;br&gt;-phoneNumber: string&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;+matchesName(searchName: string): boolean&lt;br&gt;+getRegistrations(): List&amp;lt;ShelterRegistration&amp;gt;&lt;br&gt;+createPerson(name: string, phoneNumber: string): Person&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="155" width="340" x="1241" y="648" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-74" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;&lt;font face=&quot;Helvetica&quot;&gt;Shelter&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;-shelterID: string {key}&lt;br&gt;-shelterName: string&lt;br&gt;-location: string&lt;br&gt;-capacity: int&lt;br&gt;-currentOccupancy: int&lt;br&gt;-occupancyPercentage: float&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;+getShelterName(): string&lt;br&gt;+getLocation(): string&lt;br&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+checkCapacity(shelterID: string): int&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+updateOccupancy(shelterID: string): void&lt;/span&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="210" width="300" x="2255" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-77" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-73">
+          <mxGeometry relative="1" x="0.0205" as="geometry">
+            <mxPoint x="1720" y="616" as="sourcePoint" />
+            <mxPoint x="1411" y="654" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-78" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-76">
+          <mxGeometry relative="1" x="-0.3205" as="geometry">
+            <Array as="points">
+              <mxPoint x="1900" y="745" />
+              <mxPoint x="1791" y="745" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-82" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-74">
+          <mxGeometry relative="1" x="0.2923" as="geometry">
+            <Array as="points">
+              <mxPoint x="2296" y="610" />
+              <mxPoint x="2296" y="770" />
+              <mxPoint x="2330" y="770" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-75" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontColor=#000000;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;b&gt;&lt;font face=&quot;Helvetica&quot;&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;b&gt;&lt;font face=&quot;Helvetica&quot;&gt;ShelterSearchController&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;+searchRegisteredPersonByName(name: string): List&amp;lt;ShelterRegistration&amp;gt;&lt;br&gt;+getEvacueeShelterLocation(personID: string): Shelter&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="120" width="530" x="1720" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-81" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-74">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2150" y="895" />
+              <mxPoint x="2150" y="895" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-100" connectable="0" parent="B9raTFdH7CoYwtlerGp2-81" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Has" vertex="1">
+          <mxGeometry relative="1" y="-3" as="geometry">
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-101" connectable="0" parent="B9raTFdH7CoYwtlerGp2-81" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.6494" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-102" connectable="0" parent="B9raTFdH7CoYwtlerGp2-81" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.6579" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-76" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontFamily=Helvetica;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;b&gt;&lt;font face=&quot;Helvetica&quot;&gt;ShelterRegistration&lt;/font&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div&gt;&lt;pre&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;-registrationID: string {key}&lt;br&gt;-arrivalTime: dateTime&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;+getArrivalTime(): dateTime&lt;br&gt;+getShelter(): Shelter&lt;br&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;font-family: Helvetica; text-align: center; white-space: normal;&quot;&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;&quot;&gt;ShelterRegistration&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;(personID: string, familyID: string,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;shelterID: string, arrivalTime: dateTime): ShelterRegistration&lt;/span&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="140" width="620" x="1481" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-83" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.138;entryY=0.971;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;endArrow=block;endFill=0;endSize=13;">
+          <mxGeometry relative="1" x="-0.0004" as="geometry">
+            <Array as="points">
+              <mxPoint x="1326" y="1073" />
+              <mxPoint x="52.8" y="1073" />
+            </Array>
+            <mxPoint x="1490" y="966.0000000000002" as="sourcePoint" />
+            <mxPoint x="52.77999999999997" y="447.30999999999995" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-127" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-119">
+          <mxGeometry relative="1" x="0.0023" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-128" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-120">
+          <mxGeometry relative="1" x="0.0033" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-129" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-121">
+          <mxGeometry relative="1" x="0.002" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-130" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-126">
+          <mxGeometry relative="1" x="0.0012" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-103" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontColor=#000000;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;b&gt;&lt;font face=&quot;Helvetica&quot;&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font&gt;&lt;b&gt;RoadClosureController&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;font face=&quot;Helvetica&quot;&gt;+runRiskCheck(): void&lt;/font&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="110" width="300" x="2560" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-145" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-144">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3250" y="830" />
+              <mxPoint x="3730" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-146" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-143">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-147" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-121">
+          <mxGeometry relative="1" x="0.0035" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-148" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-47">
+          <mxGeometry relative="1" x="0.0002" as="geometry">
+            <Array as="points">
+              <mxPoint x="165" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-104" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontColor=#000000;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;b&gt;ThresholdController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+changeThreshold(thresholdID: string, newValue: int): void&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+viewHistory(thresholdID: string): List&amp;lt;ThresholdChange&amp;gt;&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-rejectChange(thresholdID: string): void&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="140" width="380" x="3007" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-133" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-119" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-126">
+          <mxGeometry relative="1" x="-0.4755" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-140" connectable="0" parent="B9raTFdH7CoYwtlerGp2-133" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Sent through" vertex="1">
+          <mxGeometry relative="1" x="0.0844" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-141" connectable="0" parent="B9raTFdH7CoYwtlerGp2-133" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.7384" y="4" as="geometry">
+            <mxPoint x="2" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-142" connectable="0" parent="B9raTFdH7CoYwtlerGp2-133" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.8128" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-119" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;RoadClosureNotice&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-closureID: string {key}&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-messageText: string&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-channel: string&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-sentTime: dateTime&lt;/span&gt;&lt;/font&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;+createNotice(roadID: string, messageText: string, sentTime: dateTime): RoadClosureNotice&lt;/font&gt;&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="152" width="520" x="2121" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-131" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-120" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-121">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-134" connectable="0" parent="B9raTFdH7CoYwtlerGp2-131" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.5952" y="1" as="geometry">
+            <mxPoint x="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-135" connectable="0" parent="B9raTFdH7CoYwtlerGp2-131" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.5952" y="-1" as="geometry">
+            <mxPoint y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-136" connectable="0" parent="B9raTFdH7CoYwtlerGp2-131" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Has" vertex="1">
+          <mxGeometry relative="1" x="-0.0745" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-132" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-120" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-119">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-137" connectable="0" parent="B9raTFdH7CoYwtlerGp2-132" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.7345" as="geometry">
+            <mxPoint x="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-138" connectable="0" parent="B9raTFdH7CoYwtlerGp2-132" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8916" as="geometry">
+            <mxPoint x="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-139" connectable="0" parent="B9raTFdH7CoYwtlerGp2-132" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Recieves" vertex="1">
+          <mxGeometry relative="1" x="-0.0874" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-120" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;Road&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-roadID: string {key}&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-areaName: string&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-location: string&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-currentRiskLevel: string&lt;/span&gt;&lt;/font&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;+findRoads(): List&amp;lt;Road&amp;gt;&lt;/font&gt;&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="152" width="230" x="2796" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-121" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;b&gt;RiskAssessment&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-assessmentID: string {key}&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-riskLevel: string&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-confidenceLevel: int&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-assessmentTime: dateTime&lt;/span&gt;&lt;/font&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;+checkLevel(roadID: string): string&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;+nextCalculation(): void&lt;br&gt;&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+getLatestAssessment(areaID: string): RiskAssessment&lt;/span&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;/span&gt;&lt;/font&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="168" width="300" x="3131" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-126" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;MessageGateway&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-gatewayName: string {key}&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-limitPerMinute: int&lt;/span&gt;&lt;/font&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;+send(notice: RoadClosureNotice): void&lt;/font&gt;&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="120" width="250" x="2101" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-149" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-143" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-144">
+          <mxGeometry relative="1" x="0.0044" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-150" connectable="0" parent="B9raTFdH7CoYwtlerGp2-149" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8414" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-151" connectable="0" parent="B9raTFdH7CoYwtlerGp2-149" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.8414" as="geometry">
+            <mxPoint x="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-152" connectable="0" parent="B9raTFdH7CoYwtlerGp2-149" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Has" vertex="1">
+          <mxGeometry relative="1" x="0.0925" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-154" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-143" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-121">
+          <mxGeometry relative="1" x="-0.1573" as="geometry">
+            <Array as="points">
+              <mxPoint x="2900" y="863" />
+              <mxPoint x="2900" y="500" />
+              <mxPoint x="3206" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-155" connectable="0" parent="B9raTFdH7CoYwtlerGp2-154" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.6936" y="3" as="geometry">
+            <mxPoint x="-221" y="83" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-158" connectable="0" parent="B9raTFdH7CoYwtlerGp2-154" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8687" y="2" as="geometry">
+            <mxPoint y="-114" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-159" connectable="0" parent="B9raTFdH7CoYwtlerGp2-154" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Uses" vertex="1">
+          <mxGeometry relative="1" x="-0.3598" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-143" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;RiskThreshold&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-thresholdID: string {key}&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-riskLevel: string&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-minValue: int&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-maxValue: int&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-active: boolean&lt;/span&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+findThreshold(thresholdID: string): RiskThreshold&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+setValue(newValue: int): void&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+getChangeHistory(): List&amp;lt;ThresholdChange&amp;gt;&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="200" width="280" x="2940" y="852" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-144" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;ThresholdChange&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-changeID: string {key}&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-oldValue: int&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-newValue: int&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-changeTime: dateTime&lt;/span&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+createChange(oldValue: int, newValue: int, officerID: string,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;changeTime: dateTime): ThresholdChange&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="152" width="580" x="3440" y="883" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-161" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-160" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-162" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-160" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-69">
+          <mxGeometry relative="1" x="0.0049" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-160" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontColor=#000000;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;b&gt;&lt;font face=&quot;Helvetica&quot;&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;b&gt;StatusUpdateController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+sendStatus(taskID: string, status: string, description: string): void&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+storeOffline(update: TaskStatusUpdate): void&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+sendPending(): void&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="138" width="390" x="1580" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-165" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-163" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-164">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-166" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-163" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-167" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-163" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-76">
+          <mxGeometry relative="1" x="0.2738" as="geometry">
+            <Array as="points">
+              <mxPoint x="1946" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-168" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-163" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-73">
+          <mxGeometry relative="1" x="0.1166" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640" y="690" />
+              <mxPoint x="1640" y="725.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-163" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontColor=#000000;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;b&gt;&lt;font face=&quot;Helvetica&quot;&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;strong&gt;RegisterArrivalController&lt;/strong&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;code&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+registerArrival(name: string, phoneNumber: string, familyID: string, shelterID: string): void&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+searchPerson(name: string): List&amp;lt;Person&amp;gt;&lt;/span&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="120" width="490" x="2330" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-170" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-164" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.416;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryPerimeter=0;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-73">
+          <mxGeometry relative="1" x="0.0445" as="geometry">
+            <Array as="points">
+              <mxPoint x="2695" y="1020" />
+              <mxPoint x="1382.4" y="1020" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-171" connectable="0" parent="B9raTFdH7CoYwtlerGp2-170" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Includes" vertex="1">
+          <mxGeometry relative="1" x="0.109" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-172" connectable="0" parent="B9raTFdH7CoYwtlerGp2-170" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.4125" y="6" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-173" connectable="0" parent="B9raTFdH7CoYwtlerGp2-170" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.2109" y="-3" as="geometry">
+            <mxPoint y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-164" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;Family&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-familyID: string {key}&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-familyName: string&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-familySize: int&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-contactNumber: string&lt;/span&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+addFamily(familyID: string): void&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="140" width="230" x="2580" y="828" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-201" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-191" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-200">
+          <mxGeometry relative="1" x="0.0069" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-191" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontColor=#000000;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;ReportHandler&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+sendReport(location: string, submissionChannel: string,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;submissionTime: dateTime, urgency: string,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;reportType: string, photo: string): boolean&lt;br&gt;&lt;/span&gt;&lt;font face=&quot;Helvetica&quot;&gt;+isDuplicate(): boolean&lt;/font&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="120" width="780" x="3460" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-218" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-192" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="B9raTFdH7CoYwtlerGp2-217">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-192" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontColor=#000000;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;WarningHandler&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+getActiveWarning(areaID: string, language: string): Warning&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="120" width="380" x="4180" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-207" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-193" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="B9raTFdH7CoYwtlerGp2-206">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-208" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-193" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="B9raTFdH7CoYwtlerGp2-121">
+          <mxGeometry relative="1" x="0.014" as="geometry">
+            <Array as="points">
+              <mxPoint x="3460" y="528" />
+              <mxPoint x="3460" y="352" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-193" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontColor=#000000;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;RiskHandler&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+updateRiskLevels(): void&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="110" width="380" x="3743" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-195" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-194" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;" target="B9raTFdH7CoYwtlerGp2-48">
+          <mxGeometry relative="1" x="0.0056" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-194" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontColor=#000000;" value="&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;font face=&quot;Helvetica&quot; style=&quot;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;TaskHandler&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+acceptTask(taskID: string): void&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="110" width="380" x="780" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-200" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;font&gt;CitizenReport&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-reportID: string {key}&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-location: string&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-submissionChannel: string&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-submissionTime: dateTime&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-urgency: string&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-reportType: string&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-photo: string&lt;br&gt;&lt;/span&gt;&lt;/font&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+sendReport(location: string, submissionChannel: string,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;submissionTime: dateTime, urgency: string,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;reportType: string, photo: string): boolean&lt;/span&gt;&lt;br style=&quot;white-space: normal;&quot;&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;-checkFormat(location: string, urgency: string,&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;reportType: string, photo: string): boolean&lt;br&gt;&lt;/span&gt;+getReportID(): string&lt;br&gt;&lt;br&gt;&lt;/font&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="228" width="770" x="3490" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-209" edge="1" parent="1" source="B9raTFdH7CoYwtlerGp2-206" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="B9raTFdH7CoYwtlerGp2-121">
+          <mxGeometry relative="1" x="0.0332" as="geometry">
+            <Array as="points">
+              <mxPoint x="3480" y="754" />
+              <mxPoint x="3480" y="436" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-210" connectable="0" parent="B9raTFdH7CoYwtlerGp2-209" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Evaluates" vertex="1">
+          <mxGeometry relative="1" x="-0.2881" y="-5" as="geometry">
+            <mxPoint x="47" y="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-211" connectable="0" parent="B9raTFdH7CoYwtlerGp2-209" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.903" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-212" connectable="0" parent="B9raTFdH7CoYwtlerGp2-209" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.072" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-206" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;MonitoredArea&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-areaID: string {key}&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-name: string&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-location: string&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-currentRiskLevel: RiskLevel&lt;/span&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+updateRiskLevel(areaID: string, riskLevel: RiskLevel): boolean&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-compareRiskLevel(riskLevel: RiskLevel): boolean&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-setCurrentRiskLevel(riskLevel: RiskLevel): void&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="168" width="360" x="3753" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-217" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;Warning&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-warningID: string {key}&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-messageText: string&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-language: string&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-channel: string&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-deliveryCount: int = 0&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-recommendedAction: string&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-endTime: dateTime&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-isDrill: boolean&lt;/span&gt;&lt;/pre&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;pre&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;+findActiveWarning(areaID: string, language: string): Warning&lt;/span&gt;&lt;br style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: Helvetica; white-space: normal;&quot;&gt;-incrementDeliveryCount(): void&lt;/span&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="219" width="360" x="4190" y="704" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-219" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=13;" value="«enumeration»&lt;br&gt;RiskLevel" vertex="1">
+          <mxGeometry height="132" width="160" x="4390" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="B9raTFdH7CoYwtlerGp2-220" parent="B9raTFdH7CoYwtlerGp2-219" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div style=&quot;line-height:22px&quot;&gt;Normal&lt;br&gt;Watch&lt;br&gt;Warning&lt;br&gt;Emergency&lt;/div&gt;" vertex="1">
+          <mxGeometry height="88" width="160" y="44" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
